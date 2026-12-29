@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">"Stroboscope"</string>
+    <string name="warn_titel">"Warning: flashing light"</string>
+    <string name="warn_text">"Flashing light can trigger seizures in people with photosensitive epilepsy. Do not look into the light.\n\nUnder the strobe the fan looks as if it has stopped, but it is still spinning. Keep your fingers out."</string>
+    <string name="verstanden">"Got it"</string>
+    <string name="leuchte">"Flashlight"</string>
+    <string name="display">"Screen"</string>
+    <string name="keine_leuchte">"No flashlight"</string>
+    <string name="blitzdauer">"Flash duration"</string>
+    <string name="blitzrate">"Flash rate"</string>
+    <string name="dauer_text">"Flash duration %1$d ms: shorter is sharper, longer is brighter"</string>
+    <string name="gemerkte">"Saved frozen images"</string>
+    <string name="so_misst_du">"How to measure"</string>
+    <string name="anleitung">"1. Darken the room and hold the phone close to the fan.\n2. Start high and lower the flash rate until exactly one white dot stands still. Fine-tune with the volume keys, then tap “Save”.\n3. Keep lowering until the next image with exactly one dot and tap “Save” again.\n\nThe app calculates the speed from the two images. Images with two or more dots do not count. A single image may also show half or a third of the speed.\n\nIf the dot drifts in the direction of rotation, the flash rate is slightly too low. If it drifts against it, the rate is slightly too high."</string>
+    <string name="ueber">"Stroboscope %1$s\nFree software under the GNU GPL, version 3 or later. No warranty of any kind."</string>
+    <string name="lizenz_anzeigen">"Show license"</string>
+    <string name="lizenz_titel">"GNU GPL version 3"</string>
+    <string name="schliessen">"Close"</string>
+    <string name="sprache">"Language"</string>
+    <string name="sprache_system">"System"</string>
+    <string name="suchlauf">"Sweep ↓"</string>
+    <string name="halt">"Hold"</string>
+    <string name="merken">"Save"</string>
+    <string name="start">"Start"</string>
+    <string name="stopp">"Stop"</string>
+    <string name="loeschen">"Delete"</string>
+    <string name="bereit">"Ready"</string>
+    <string name="display_info">"Screen at %1$.0f frames/s, at most %2$.0f flashes/min."</string>
+    <string name="leuchte_schaerfer">"The flashlight is usually sharper."</string>
+    <string name="rate">"%1$.0f RPM"</string>
+    <string name="blitzt_mit">"Flashing at %1$.2f Hz"</string>
+    <string name="drehzahl">"Speed: %1$.0f RPM"</string>
+    <string name="rate_gemerkt">"%1$.0f RPM saved"</string>
+    <string name="noch_keine">"None yet."</string>
+    <string name="weiter_senken">"Now keep lowering the rate and save the next image with one dot."</string>
+    <string name="passt_nicht">"These values do not fit together. Delete any image that showed more than one dot or was drifting."</string>
+    <string name="volle_drehzahl">"%1$.0f RPM  full speed"</string>
+    <string name="teil_drehzahl">"%1$.0f RPM  1/%2$d of the speed"</string>
+    <string name="messung">"Target %1$.2f Hz, actual %2$.2f Hz, jitter ±%3$.1f ms"</string>
+    <string name="bilder_fehlen">"The screen is dropping frames"</string>
+    <string name="zu_schnell">"Too fast for this phone, please lower the rate"</string>
+    <string name="springt">"Flash jumps between frames, steady at %1$.0f RPM"</string>
+    <string name="leuchte_fehler">"Flashlight unavailable (%1$s)"</string>
+</resources>

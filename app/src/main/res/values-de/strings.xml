@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">"Stroboskop"</string>
+    <string name="warn_titel">"Achtung, Blitzlicht"</string>
+    <string name="warn_text">"Blitzlicht kann bei Menschen mit lichtempfindlicher Epilepsie Anfälle auslösen. Nicht in die Leuchte sehen.\n\nDer Lüfter sieht im Blitzlicht stehend aus, dreht sich aber weiter. Nicht hineinfassen."</string>
+    <string name="verstanden">"Verstanden"</string>
+    <string name="leuchte">"Leuchte"</string>
+    <string name="display">"Display"</string>
+    <string name="keine_leuchte">"Keine Leuchte"</string>
+    <string name="blitzdauer">"Blitzdauer"</string>
+    <string name="blitzrate">"Blitzrate"</string>
+    <string name="dauer_text">"Blitzdauer %1$d ms: kürzer ist schärfer, länger ist heller"</string>
+    <string name="gemerkte">"Gemerkte Stillstände"</string>
+    <string name="so_misst_du">"So misst du"</string>
+    <string name="anleitung">"1. Raum abdunkeln, Handy nah an den Lüfter halten.\n2. Oben beginnen und die Blitzrate senken, bis genau ein weißer Punkt stillsteht. Mit den Lautstärketasten fein nachstellen, dann „Merken“.\n3. Weiter senken bis zum nächsten Bild mit genau einem Punkt und wieder „Merken“.\n\nAus beiden Bildern rechnet die App die Drehzahl aus. Bilder mit zwei oder mehr Punkten zählen nicht. Ein einzelnes Bild kann auch die halbe oder ein Drittel der Drehzahl zeigen.\n\nWandert der Punkt in Drehrichtung, ist die Blitzrate etwas zu niedrig, gegen die Drehrichtung etwas zu hoch."</string>
+    <string name="ueber">"Stroboskop %1$s\nFreie Software unter der GNU GPL, Version 3 oder später. Ohne jede Gewährleistung."</string>
+    <string name="lizenz_anzeigen">"Lizenz anzeigen"</string>
+    <string name="lizenz_titel">"GNU GPL Version 3"</string>
+    <string name="schliessen">"Schließen"</string>
+    <string name="sprache">"Sprache"</string>
+    <string name="sprache_system">"System"</string>
+    <string name="suchlauf">"Suchlauf ↓"</string>
+    <string name="halt">"Halt"</string>
+    <string name="merken">"Merken"</string>
+    <string name="start">"Start"</string>
+    <string name="stopp">"Stopp"</string>
+    <string name="loeschen">"Löschen"</string>
+    <string name="bereit">"Bereit"</string>
+    <string name="display_info">"Display mit %1$.0f Bildern/s, höchstens %2$.0f Blitze/min."</string>
+    <string name="leuchte_schaerfer">"Die Leuchte misst meist schärfer."</string>
+    <string name="rate">"%1$.0f /min"</string>
+    <string name="blitzt_mit">"Blitzt mit %1$.2f Hz"</string>
+    <string name="drehzahl">"Drehzahl: %1$.0f /min"</string>
+    <string name="rate_gemerkt">"%1$.0f /min gemerkt"</string>
+    <string name="noch_keine">"Noch keine."</string>
+    <string name="weiter_senken">"Jetzt weiter senken und das nächste Bild mit einem Punkt merken."</string>
+    <string name="passt_nicht">"Die Werte passen nicht zusammen. Lösche ein Bild, das mehr als einen Punkt zeigte oder wanderte."</string>
+    <string name="volle_drehzahl">"%1$.0f /min  volle Drehzahl"</string>
+    <string name="teil_drehzahl">"%1$.0f /min  1/%2$d der Drehzahl"</string>
+    <string name="messung">"Soll %1$.2f Hz, ist %2$.2f Hz, Schwankung ±%3$.1f ms"</string>
+    <string name="bilder_fehlen">"Das Display lässt Bilder aus"</string>
+    <string name="zu_schnell">"Zu schnell für dieses Handy, bitte die Rate senken"</string>
+    <string name="springt">"Der Blitz springt im Bildraster, ruhig bei %1$.0f /min"</string>
+    <string name="leuchte_fehler">"Leuchte nicht verfügbar (%1$s)"</string>
+</resources>
